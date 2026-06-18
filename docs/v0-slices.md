@@ -5,7 +5,7 @@ working state with CLI behavior, tests, and docs updated where relevant.
 
 ## Progress
 
-- [ ] Slice 1: Account Run Starts
+- [x] Slice 1: Account Run Starts
 - [ ] Slice 2: Accounts Get Cited Signals
 - [ ] Slice 3: Evidence Produces ICP Scores
 - [ ] Slice 4: Qualified Accounts Get VVP Suggestions
@@ -23,6 +23,9 @@ uv run gtm run --input data/sample_accounts.csv --icp icp/job-search.yaml
 
 Done when the CLI can create a run, ingest accounts from CSV, dedupe by domain,
 persist the run/accounts, and show a useful run ID or summary.
+
+Status: complete. The command creates a persisted SQLite run in `.gtm/gtm.db`,
+dedupes accounts by normalized domain, and prints run summary counts.
 
 ## Slice 2: Accounts Get Cited Signals
 

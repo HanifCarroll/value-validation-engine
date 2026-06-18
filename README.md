@@ -20,6 +20,12 @@ Run the CLI shell:
 uv run gtm --help
 ```
 
+Run the current v0 slice:
+
+```bash
+uv run gtm run --input data/sample_accounts.csv --icp icp/job-search.yaml
+```
+
 Run checks:
 
 ```bash

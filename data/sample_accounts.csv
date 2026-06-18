@@ -1,1 +1,4 @@
 name,domain,source_url,discovery_query
+Northstar AI,northstar.example,https://example.com/northstar-ai,Series A AI product companies hiring FDE
+Northstar AI Duplicate,https://www.northstar.example/careers,https://example.com/northstar-ai-careers,Series A AI product companies hiring FDE
+Brightflow Labs,brightflow.example,https://example.com/brightflow-labs,AI product companies hiring software engineer
